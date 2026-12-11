@@ -1,0 +1,19 @@
+
+# React dependencies
+frontend/node_modules/
+
+# Python virtual environment
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal database
+backend/database/expenses.db
+
+# Environment variables
+.env
+
+# Build files
+frontend/dist/
