@@ -3,6 +3,13 @@
 
 A full-stack web application built to manage daily expenses, track monthly spending, visualize expenses through charts, and receive AI-based expense category suggestions.
 
+## Project Screenshots
+
+### Dashboard
+
+![Smart Personal Expense Tracker Dashboard](screenshots/dashboard.png)
+
+
 ## Features
 
 - Add, edit, and delete expenses.
